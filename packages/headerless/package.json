@@ -3,14 +3,11 @@
   "version": "0.2.1",
   "description": "Strips format-defining header fields from binary assets at build time. Bundler-agnostic core.",
   "type": "module",
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
+      "import": "./dist/index.js"
     }
   },
   "files": [
@@ -18,8 +15,8 @@
     "demo"
   ],
   "scripts": {
-    "build": "tsup",
-    "dev": "tsup --watch",
+    "build": "rm -rf dist && tsc",
+    "dev": "tsc --watch",
     "test": "vitest run",
     "test:watch": "vitest",
     "prepublishOnly": "npm run build"
@@ -35,8 +32,7 @@
   "author": "firejune",
   "license": "MIT",
   "devDependencies": {
-    "tsup": "^8.0.0",
-    "typescript": "^5.0.0",
+    "typescript": "^7.1.2",
     "vitest": "^4.0.0"
   },
   "repository": {

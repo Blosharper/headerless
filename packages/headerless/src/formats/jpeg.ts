@@ -1,5 +1,5 @@
-import { ParseError } from '../types'
-import type { HeaderSpec } from '../types'
+import { ParseError } from '../types.ts'
+import type { HeaderSpec } from '../types.ts'
 
 // The cut is the SOFn segment alone, located by walking the markers (its offset
 // varies per file — a fixed-length cut would strip only the constant SOI/APP0

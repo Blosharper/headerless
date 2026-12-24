@@ -1,9 +1,9 @@
-import { detect } from './detect'
-import { locateJpeg, rebuildJpeg } from './formats/jpeg'
-import { locatePng, rebuildPng } from './formats/png'
-import { locateWebp, rebuildWebp } from './formats/webp'
-import { ParseError, UnsupportedFormatError } from './types'
-import type { Format, Fragment, HeaderSpec } from './types'
+import { detect } from './detect.ts'
+import { locateJpeg, rebuildJpeg } from './formats/jpeg.ts'
+import { locatePng, rebuildPng } from './formats/png.ts'
+import { locateWebp, rebuildWebp } from './formats/webp.ts'
+import { ParseError, UnsupportedFormatError } from './types.ts'
+import type { Format, Fragment, HeaderSpec } from './types.ts'
 
 /**
  * Locate the file-unique header fields for a buffer.

@@ -1,5 +1,5 @@
-import { restore } from './ops'
-import type { Format, Fragment } from './types'
+import { restore } from './ops.ts'
+import type { Format, Fragment } from './types.ts'
 
 /** A fragment as the bundler adapter serializes it into the app bundle. */
 export interface SerializedFragment {

@@ -96,7 +96,7 @@ this repository and no OTP to type. That is what `id-token: write` in the
 job's permissions is for, and it is also what lets the publish carry
 `--provenance`.
 
-`prepublishOnly` in each package runs its `tsup` build before npm packs
+`prepublishOnly` in each package runs its `tsc` build before npm packs
 anything, and the workflow builds all workspaces first so the plugin's `.d.ts`
 generation always finds the core's dist — even on a run where only the plugin
 releases.
