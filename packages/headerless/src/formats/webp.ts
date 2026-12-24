@@ -1,5 +1,5 @@
-import { ParseError, UnsupportedFormatError } from '../types'
-import type { HeaderSpec } from '../types'
+import { ParseError, UnsupportedFormatError } from '../types.ts'
+import type { HeaderSpec } from '../types.ts'
 
 // WebP layout:
 //   [0..4)   "RIFF"                constant

@@ -1,5 +1,5 @@
-import { ParseError } from '../types'
-import type { HeaderSpec } from '../types'
+import { ParseError } from '../types.ts'
+import type { HeaderSpec } from '../types.ts'
 
 export const PNG_SIG = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]
 
