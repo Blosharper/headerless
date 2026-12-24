@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.2.0](https://github.com/Blosharper/headerless/compare/vite-plugin-headerless-v0.1.6...vite-plugin-headerless-v0.2.0) (2026-12-24)
+
+
+### ⚠ BREAKING CHANGES
+
+* `headerless` and `vite-plugin-headerless` no longer ship a CommonJS build. `require()` of either package needs a Node version that can require ES modules (22.12 or later); use `import` otherwise.
+
+### Features
+
+* ship ESM only and build with tsc on TypeScript 7.1 ([#27](https://github.com/Blosharper/headerless/issues/27)) ([4eb5c69](https://github.com/Blosharper/headerless/commit/4eb5c69cabfabc720de28745f6e3257050358fa2))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * headerless bumped from ^0.2.1 to ^0.3.0
+
 ## [0.1.6](https://github.com/Blosharper/headerless/compare/vite-plugin-headerless-v0.1.5...vite-plugin-headerless-v0.1.6) (2026-10-29)
 
 

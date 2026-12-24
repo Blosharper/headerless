@@ -1,6 +1,6 @@
 {
   "name": "headerless",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Strips format-defining header fields from binary assets at build time. Bundler-agnostic core.",
   "type": "module",
   "types": "./dist/index.d.ts",
